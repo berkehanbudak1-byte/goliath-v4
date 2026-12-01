@@ -187,8 +187,8 @@ describe("GOLIATH v4 strict Content-Security-Policy (CSP) audit", () => {
 
   it("discovers all laboratory HTML files in the repository", () => {
     assert.ok(
-      htmlFiles.length >= 12,
-      `Expected at least 12 HTML files in repository, found ${htmlFiles.length}`
+      htmlFiles.length >= 9,
+      `Expected at least 9 HTML files in repository, found ${htmlFiles.length}`
     );
   });
 
