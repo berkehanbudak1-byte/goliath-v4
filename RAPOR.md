@@ -11,11 +11,11 @@ v0.7 simülatöründen başlayan çalışmanın özeti. Bütün sayılar bu mode
 | `template.html` + `build.js` | Arayüz şablonu; `node build.js` motoru ve `llm-runs.json` kaydını gömer |
 | `run_atom.js` + `analyze_atom.js` + `llm-runs.json` | H-ATOM dış karar arayüzü deneyi, analizi ve 60 koşuluk yeniden oynatılabilir karar kaydı |
 | `validate.js` | Doğrulama paketi: `node validate.js` (20 birim ve hipotez testi) |
-| `validation-log.txt`, `validation-results.json` | Son doğrulama çıktısı |
+| `validation-log.txt` | Son doğrulama çıktısı |
 | `WHITEPAPER-GOLIATH.md` + `ONKAYIT-*.md` | Ön kayıtlı deney protokolleri ve teknik makale (`H-KOVAN`, `H-KALKAN`, `H-DISTILL`) |
 | `build_3d.js` → `goliath-3d.html`, `goliath-student-v4.html` | Etkileşimli 3B doğrulama ekranı (`Savunma Kalkanı` seçicisi + 353 parametreli öğrenci MLP) |
 | `kovan_*.js`, `kalkan_*.js`, `distill_student.js` | `H-KOVAN`/`V2`, `H-KALKAN`/`V2` ve öğrenci damıtma deneyleri ile sonuç JSON'ları |
-| `reference/` | v0.8, v1.1, v2.1 ve v3.0 motorları ve sayfaları (kalıcı kayıt) |
+| `reference/` | `engine-v3.0.js` ve `goliath-v3.0.html` (kalıcı kayıt) |
 
 ## v0.7'deki hatalar ve düzeltmeler
 
